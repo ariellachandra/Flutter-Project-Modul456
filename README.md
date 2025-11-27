@@ -1,6 +1,7 @@
-# tugas4_kelompok
+# Projek Flutter untuk Modul 4, 5, dan 6
 
 A new Flutter project.
+Di dalamnya termasuk projek Praktikum dan Tugas Praktikum
 
 ## Getting Started
 
